@@ -77,7 +77,7 @@ export default function UserDetailPreview() {
       <div className="mt-8">
         <Button
           onClick={() => generateAndDownloadPdf(formData)}
-          className="w-full py-6 text-lg"
+          className="w-full py-6 text-lg btn-custom"
         >
           <Download className="mr-2 h-5 w-5" />
           Download PDF

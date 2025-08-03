@@ -185,3 +185,7 @@
     @apply bg-background text-foreground;
   }
 }
+
+.btn-custom {
+  @apply w-full bg-gradient-to-r from-green-800 via-green-700 to-green-500 text-white hover:from-green-900 hover:to-green-400 cursor-pointer;
+}

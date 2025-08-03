@@ -161,7 +161,7 @@ export default function UserDetailForm() {
                 )}
               />
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <Button type="submit" className="w-full">
+                <Button type="submit" className="btn-custom">
                   <Eye className="mr-2 h-4 w-4" /> View PDF
                 </Button>
                 {/* <Button
